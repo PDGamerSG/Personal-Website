@@ -27,6 +27,23 @@ export interface Hackathon {
 
 export const hackathons: Hackathon[] = [
   {
+    project: 'RelayProof',
+    tagline:
+      'Tests cheaper AI models on a copy of real traffic, and only lets one take over when the numbers say it is good enough.',
+    event: 'Geek Room Global AI Hackathon',
+    short: 'Global AI Hack',
+    where: 'Online',
+    date: 'Nov 2026',
+    track: 'Open-Source Bifrost Gateway',
+    place: 1,
+    team: 'Team Vulcan',
+    tags: ['Bifrost', 'Go', 'React', 'Claude'],
+    image: '/projects/relayproof.webp',
+    imageDark: true,
+    demo: 'https://relayproof.pallabdas.me/',
+    github: 'https://github.com/PDGamerSG/relayproof',
+  },
+  {
     project: 'Helium',
     tagline:
       'Turns meetings and email into one team memory that knows what is true now, who said it, and what it replaced.',

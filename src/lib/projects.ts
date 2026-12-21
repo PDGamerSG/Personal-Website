@@ -18,6 +18,22 @@ export interface Project {
 
 export const projects: Project[] = [
 {
+    title: 'RelayProof',
+    description:
+    'A plugin for the Bifrost AI gateway that proves when a cheaper model is good enough to take over real traffic. It replays a sample of requests on cheaper models, has a judge compare every pair, then ramps the winner up and rolls it back by itself if it starts failing. Won the Bifrost theme at the Global AI Hackathon 2026.',
+    highlights: [
+      'A Bifrost gateway plugin that tests cheaper AI models on a sample of real requests before you switch.',
+      'Ramps up a model that passes, and rolls it back by itself if it starts failing.',
+      'Won the Bifrost theme at the Global AI Hackathon 2026.',
+    ],
+    tags: ['Go', 'React', 'TypeScript', 'LLM Gateway', 'Docker'],
+    github: 'https://github.com/PDGamerSG/relayproof',
+    demo: 'https://relayproof.pallabdas.me/',
+    image: '/projects/relayproof.webp',
+    featured: true,
+    status: 'completed',
+},
+{
     title: 'Relay: Workflow Orchestration Engine',
     description:
     'A durable workflow engine for LLM agents. A planner model turns a goal into a graph of steps that run in parallel, every result is saved to Postgres, and a crashed run picks up from the last finished step. One Next.js app with a live dashboard, deployable to Vercel with Neon.',
@@ -125,17 +141,6 @@ export const projects: Project[] = [
     github: 'https://github.com/PDGamerSG/Paytm-clone',
     featured: false,
     status: 'in-progress',
-},
-  {
-    title: 'Ventilair India',
-    description:
-    'Production website for Ventilair India, a leading industrial fan and blower manufacturer. Next.js 16 App Router, React 19, Framer Motion, and Tailwind CSS v4. Fully SSR and SEO-optimised with Core Web Vitals tuning, JSON-LD, sitemap, and PWA support.',
-    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
-    github: 'https://github.com/PDGamerSG/Ventilair-Project',
-    demo: 'https://lcdas.in/',
-    image: '/projects/ventilair.png',
-    featured: true,
-    status: 'completed',
 },
     {
         title: 'VTOP Extension',

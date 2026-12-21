@@ -261,7 +261,7 @@ export default function ProjectsPage() {
         <div className="mb-5 flex flex-col gap-1">
           <h2 className="text-lg font-semibold tracking-tight text-foreground">Hackathons</h2>
           <p className="text-sm text-muted-foreground">
-            Weekend builds with Team Vulcan. Two wins and a second place.
+            Weekend builds with Team Vulcan. Three wins and a second place.
           </p>
         </div>
         <HackathonBadges hackathons={hackathons} />

@@ -6,6 +6,7 @@ import { ArrowRight, ArrowUpRight, Github, Linkedin, Instagram } from 'lucide-re
 import { nowData } from '@/lib/now'
 import { StatStrip } from '@/components/stat-strip'
 import { Career } from '@/components/career'
+import { OpenSource } from '@/components/open-source'
 import { HireMe } from '@/components/hire-me'
 import { SpaceSnake } from '@/components/space-snake'
 import { DotName } from '@/components/dot-name'
@@ -43,7 +44,7 @@ const socials = [
 export default function HomePage() {
   const posts = getAllPosts().slice(0, 4)
   const featuredProjects = projects.slice(0, 4)
-  // placings come first in the list, so the homepage keeps those and the newest build
+  // placings come first in the list, so the homepage shows those
   const featuredHackathons = hackathons.slice(0, 4)
 
   return (
@@ -174,7 +175,7 @@ export default function HomePage() {
           <div className="flex flex-col gap-1">
             <h2 className="text-lg font-semibold tracking-tight text-foreground">Hackathons</h2>
             <p className="text-sm text-muted-foreground">
-              Weekend builds with Team Vulcan. Two wins and a second place.
+              Weekend builds with Team Vulcan. Three wins and a second place.
             </p>
           </div>
           <Link href="/projects" className="group flex shrink-0 items-center gap-1 text-xs text-muted-foreground transition-colors hover:text-foreground">
@@ -183,6 +184,9 @@ export default function HomePage() {
         </div>
         <HackathonBadges hackathons={featuredHackathons} />
       </section>
+
+      {/* ── Open source ── */}
+      <OpenSource />
 
       {/* ── Career ── */}
       <Career />
